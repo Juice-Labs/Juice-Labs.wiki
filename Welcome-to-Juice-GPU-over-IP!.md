@@ -6,7 +6,7 @@
 
 ## What is Juice?
 
-Juice is **GPU-over-IP**: a software application that routes GPU workloads over standard networking, creating a client-server model where virtual remote GPU capacity is provided by Server machines that have physical GPUs (GPU Hosts) to Client machines that are running GPU-hungry applications (Application Hosts). A single GPU Host can service an arbitrary number of Application Hosts.
+Juice is **GPU-over-IP**: a software application that routes GPU workloads over standard networking, creating a **client-server model** where **virtual remote GPU capacity** is provided by Server machines that have physical GPUs (GPU Hosts) to Client machines that are running GPU-hungry applications (Application Hosts). A single GPU Host can service an arbitrary number of Application Hosts.
 
 Client applications are unaware that the physical GPU is remote, and physical GPUs are unaware that the workloads they are servicing are remote -- therefore **no modifications are necessary to applications or hardware.**
 
@@ -14,11 +14,11 @@ Client applications are unaware that the physical GPU is remote, and physical GP
 
 GPU capacity is increasingly critical to major trends in computing, but its use is hampered by a major limitation: a GPU-hungry application can only run in the same physical machine as the GPU itself.  This limitation causes extreme local-resourcing problems -- there's either not enough (or none, depending on the size and power needs of the device), or GPU capacity sits idle and wasted (utilization is broadly estimated at below 15%).
 
-By abstracting application hosts from physical GPUs, Juice decouples GPU-consuming clients from GPU-providing servers:
+**By abstracting application hosts from physical GPUs, Juice decouples GPU-consuming clients from GPU-providing servers:**
 
-1. Any client workload can access GPU from anywhere, creating new capabilities
-2. GPU capacity is pooled and shared across wide areas -- GPU hardware scales independently of other computing resources
-3. GPU utilization is driven much higher, and stranded capacity is rescued, by dynamically adding multiple clients to the same GPU based on resource needs and availability -- i.e. more workloads are served with the same GPU hardware
+1. **Any client workload can access GPU from anywhere, creating new capabilities**
+1. **GPU capacity is pooled and shared across wide areas -- GPU hardware scales independently of other computing resources**
+1. **GPU utilization is driven much higher, and stranded capacity is rescued, by dynamically adding multiple clients to the same GPU based on resource needs and availability -- i.e. more workloads are served with the same GPU hardware**
 
 ***
 
@@ -43,7 +43,7 @@ Juice Server runs:
 
 **[Juice for Windows](#)**
 
-### Environment
+### Deployment Environments
 
 The only requirements are:
 * The Client must have access to the Server IP address and port
@@ -53,17 +53,22 @@ So Juice can be deployed in any environment -- in-home, on-prem, edge, hybrid, c
 
 ### Applications
 
-#### Machine Learning
+#### ML / AI (Ubuntu or Windows)
 
-**SUPPORTED (BETA)**
+SUPPORTED (BETA):
 
-Training and inference for models implemented in PyTorch or TensorFlow
-
-Examples:
+Training and inference for models implemented in PyTorch or TensorFlow, like:
 * Resnet
 * Stable Diffusion (e.g. https://github.com/AUTOMATIC1111/stable-diffusion-webui)
 * ... or try anything on https://pytorch.org/hub/, and [let us know how it goes!](https://discord.gg/xWHXNX8b3V)
 
-**ALPHA**
+#### Graphics (Windows only)
 
-* Graphical applications
+SUPPORTED (BETA):
+
+* [vkcube](https://github.com/krh/vkcube) - a simple spinning-cube application for confirming that Juice is set up properly end-to-end
+* [Superposition](https://benchmark.unigine.com/superposition) - a gaming benchmark & performance test
+
+***
+
+**[Join our Discord Server](https://discord.gg/xWHXNX8b3V) for ideas, questions, and feedback**
