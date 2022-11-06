@@ -14,7 +14,7 @@ The Juice Server software: [JuiceServer-ubuntu-22.zip](https://s3.console.aws.am
 ## Juice Server (Ubuntu with NVIDIA GPU)
 ### Setting up a GPU Host (Server)
 Any machine that houses a physical GPU and is intended to provide remote GPU service to clients should be set up as a GPU Host (Server):
-1. Make sure that NVIDIA driver version `515.48`, is installed ([download the 515.48 driver here](https://www.nvidia.com/Download/driverResults.aspx/189809/en-us/)).
+1. Make sure that NVIDIA driver version `515.48`, is installed ([download the 515.48 driver here](https://www.nvidia.com/Download/driverResults.aspx/189809/en-us/)). _should we add steps here to instruct on how to do this_
 1. Allow access to port `43210`
 1. Open a shell in the directory that contains `JuiceServer-ubuntu-22.zip`
 1. `sudo apt install -y unzip`
@@ -32,11 +32,6 @@ To make the GPU Host (Server) ready to serve remote GPU to Application Hosts (Cl
 ## Juice Client (Ubuntu)
 ### Setting up an Application Host (Client)
 Any machine running applications that require acceleration by a remote GPU should be set up as an Application Host (Client).
-
-Install LLVM 13
-1. `wget https://apt.llvm.org/llvm.sh`
-1. `chmod +x llvm.sh`
-1. `./llvm.sh 13 all`
 
 Install libstdc++-10
 1. `add-apt-repository ppa:ubuntu-toolchain-r/test`
