@@ -58,6 +58,5 @@ Edit `juice.cfg`
 1. Any application executed from here will be run through Juice: `<<application>> <<args>>`
 
 **On the Application Host (Client), there will be a `juice.log` file stored in the location you set for the `logFile` parameter.**
-
+***
 For help or feedback, hit us up on [Juice Labs Discord](https://discord.gg/xWHXNX8b3V).
-
