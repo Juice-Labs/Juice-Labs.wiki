@@ -1,3 +1,5 @@
+For help or feedback, hit us up on [Juice Labs Discord](https://discord.gg/xWHXNX8b3V).
+
 ### Latest release of Juice for Windows
 `2022-11-03-2240-dcac5cd9`
 
@@ -27,6 +29,8 @@ To make the GPU Host (Server) ready to serve remote GPU to Application Hosts (Cl
 1. Leave the resulting window open
 1. Note the IP address of the GPU Host (Server)
 
+**On the GPU Host (Server), there will be one log file for each Application Host (Client) that connects, stored in `???`.**
+
 ## Juice Client (Windows)
 ### Setting up an Application Host (Client)
 Any machine running applications that require acceleration by a remote GPU should be set up as an Application Host (Client).
@@ -34,9 +38,15 @@ Any machine running applications that require acceleration by a remote GPU shoul
 1. Extract `JuiceClient-windows.zip` to an easily accessible directory, e.g. `JuiceClient`
 1. Inside that directory, edit `juice.cfg` with a text editor (e.g. Notepad)
 1. In `juice.cfg`, set the `host` parameter to the IP address of the GPU Host (Server)
+1. Set `logFile` to a local path of your choice
 1. Save `juice.cfg`
 
 ### Running an application with Juice on an Application Host (Client)
 1. Find the full path of the application you want to launch via Juice, e.g. `C:\Users\Charles\Desktop\JuiceClient\vkcube.exe`
 1. Open a command prompt in your `JuiceClient` directory
 1. Run `juicify "[full application path]"`; e.g. `juicify "C:\Users\Charles\Desktop\JuiceClient\vkcube.exe"`
+
+**On the Application Host (Client), there will be a `juice.log` file stored in the location you set for the `logFile` parameter.**
+
+***
+For help or feedback, hit us up on [Juice Labs Discord](https://discord.gg/xWHXNX8b3V).
