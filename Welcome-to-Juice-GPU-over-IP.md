@@ -1,6 +1,6 @@
-**[Juice for Ubuntu](#)**
+**[Juice for Linux(Ubuntu)](https://github.com/Juice-Labs/juice-hub/wiki/Juice-for-Linux-(Ubuntu))**
 
-**[Juice for Windows](#)**
+**[Juice for Windows](https://github.com/Juice-Labs/juice-hub/wiki/Juice-for-Windows)**
 
 **[Join our Discord Server](https://discord.gg/xWHXNX8b3V) for ideas, questions, and feedback**
 
@@ -25,6 +25,7 @@ GPU capacity is increasingly critical to major trends in computing, but its use 
 ## Supported Uses
 
 ### Systems
+Juice supports 64-bit architectures, operating systems, and applications.
 
 Juice Client runs:
 * On Windows or Ubuntu 22 operating systems
@@ -39,9 +40,9 @@ Juice Server runs:
 
 > Operating systems need not match between Client and Server - e.g. you can run Windows Clients against an Ubuntu Server.
 
-**[Juice for Ubuntu](#)**
+**[Juice for Linux(Ubuntu)](https://github.com/Juice-Labs/juice-hub/wiki/Juice-for-Linux-(Ubuntu))**
 
-**[Juice for Windows](#)**
+**[Juice for Windows](https://github.com/Juice-Labs/juice-hub/wiki/Juice-for-Windows)**
 
 ### Deployment Environments
 
