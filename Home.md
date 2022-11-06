@@ -8,7 +8,7 @@
 
 ## What is Juice?
 
-Juice is **GPU-over-IP**: a software application that routes GPU workloads over standard networking, creating a **client-server model** where **virtual remote GPU capacity** is provided by Server machines that have physical GPUs (GPU Hosts) to Client machines that are running GPU-hungry applications (Application Hosts). A single GPU Host can service an arbitrary number of Application Hosts.
+Juice is **GPU-over-IP**: a software application that routes GPU workloads over standard networking, creating a **client-server model** where **virtual remote GPU capacity** is provided _from_ Server machines that have physical GPUs (GPU Hosts) _to_ Client machines that are running GPU-hungry applications (Application Hosts). A single GPU Host can service an arbitrary number of Application Hosts.
 
 Client applications are unaware that the physical GPU is remote, and physical GPUs are unaware that the workloads they are servicing are remote -- therefore **no modifications are necessary to applications or hardware.**
 
