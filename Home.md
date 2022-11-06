@@ -1,6 +1,6 @@
 # Welcome to Juice GPU-over-IP
 
-**[Juice for Linux(Ubuntu)](https://github.com/Juice-Labs/juice-hub/wiki/Juice-for-Linux-(Ubuntu))**
+**[Juice for Linux (Ubuntu)](https://github.com/Juice-Labs/juice-hub/wiki/Juice-for-Linux-(Ubuntu))**
 
 **[Juice for Windows](https://github.com/Juice-Labs/juice-hub/wiki/Juice-for-Windows)**
 
@@ -42,7 +42,7 @@ Juice Server runs:
 
 > Operating systems need not match between Client and Server - e.g. you can run Windows Clients against an Ubuntu Server.
 
-**[Juice for Linux(Ubuntu)](https://github.com/Juice-Labs/juice-hub/wiki/Juice-for-Linux-(Ubuntu))**
+**[Juice for Linux (Ubuntu)](https://github.com/Juice-Labs/juice-hub/wiki/Juice-for-Linux-(Ubuntu))**
 
 **[Juice for Windows](https://github.com/Juice-Labs/juice-hub/wiki/Juice-for-Windows)**
 
