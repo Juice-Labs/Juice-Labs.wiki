@@ -1,3 +1,11 @@
+### How can I get help?
+
+_Join the [Juice Labs Discord Server](https://discord.gg/xWHXNX8b3V), and ask in the #questions channel._
+
+### How can I provide feedback?
+
+_Join the [Juice Labs Discord Server](https://discord.gg/xWHXNX8b3V), and ask in the #feedback channel._
+
 ### Can I run the Juice Client and Juice Server on the same machine just to try it out?
 
 _Yes, this is called Loopback Mode.  Just point the client to_ `127.0.0.1`_.  Of course the machine will need a physical GPU to act as a Juice Server._
