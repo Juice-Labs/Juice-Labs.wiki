@@ -11,9 +11,9 @@ Your use of Juice is governed by these [Terms and Conditions](https://github.com
 
 The Visual C++ runtime: [vc_redist.x64.exe](https://aka.ms/vs/17/release/vc_redist.x64.exe)
 
-The Juice Client software: [JuiceClient-windows.zip](https://s3.console.aws.amazon.com/s3/object/juice-artifacts?region=us-east-2&prefix=builds/2022-11-03-2240-dcac5cd9/JuiceClient-windows.zip)
+The Juice Client software: _add link_ [JuiceClient-windows.zip](#)
 
-The Juice Server software: [JuiceServer-windows.zip](https://s3.console.aws.amazon.com/s3/object/juice-artifacts?region=us-east-2&prefix=builds/2022-11-03-2240-dcac5cd9/JuiceServer-windows.zip)
+The Juice Server software: _add link_ [JuiceServer-windows.zip](#)
 
 ***
 
