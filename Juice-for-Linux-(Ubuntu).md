@@ -22,7 +22,6 @@ Any machine that houses a physical GPU and is intended to provide remote GPU ser
 1. `sudo apt install -y unzip`
 1. `unzip JuiceServer-ubuntu-22.zip -d JuiceServer`
 1. `cd JuiceServer`
-1. `sudo ./llvm.sh 13 all`
 1. `./setup.sh`
 
 ### Running a GPU Host (Server)
