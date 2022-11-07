@@ -3,6 +3,8 @@ For help or feedback, hit us up on [Juice Labs Discord](https://discord.gg/xWHXN
 ### Latest release of Juice for Ubuntu
 `2022-11-03-2240-dcac5cd9`
 
+Your use of Juice is governed by these [Terms and Conditions](https://github.com/Juice-Labs/juice-hub/wiki/Terms-and-Conditions).
+
 ***
 
 ## Juice Server (Ubuntu with NVIDIA GPU)
