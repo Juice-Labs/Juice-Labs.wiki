@@ -6,6 +6,8 @@
 
 **[Join our Discord Server](https://discord.gg/xWHXNX8b3V) for ideas, questions, and feedback**
 
+Your use of Juice is governed by these [Terms and Conditions](https://github.com/Juice-Labs/juice-hub/wiki/Terms-and-Conditions).
+
 ## What is Juice?
 
 Juice is **GPU-over-IP**: a software application that routes GPU workloads over standard networking, creating a **client-server model** where **virtual remote GPU capacity** is provided _from_ Server machines that have physical GPUs (GPU Hosts) _to_ Client machines that are running GPU-hungry applications (Application Hosts). A single GPU Host can service an arbitrary number of Application Hosts.
