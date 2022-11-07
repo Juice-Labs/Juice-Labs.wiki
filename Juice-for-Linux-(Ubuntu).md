@@ -25,9 +25,11 @@ Any machine that houses a physical GPU and is intended to provide remote GPU ser
 
 ### Running a GPU Host (Server)
 To make the GPU Host (Server) ready to serve remote GPU to Application Hosts (Clients):
-1. _these steps are missing from [the Linux instructions doc](https://docs.google.com/document/d/16-TDnH8h34OyYrjy-sIVhYGqmdg1VDOXyNBsmcme6RQ)?_
+1. Open a shell in the same directory, e.g. `JuiceServer`
+1. Run `./run.sh`
+1. Note the IP address of the GPU Host (Server)
 
-**On the GPU Host (Server), there will be one log file for each Application Host (Client) that connects, stored in `/home/ubuntu/juice/agent/log`.**
+**On the GPU Host (Server), there will be one log file for each Application Host (Client) that connects. These are stored in the `agent/log` directory relative to where the server is installed e.g. `JuiceServer/agent/log`.**
 
 ## Juice Client (Ubuntu)
 ### Setting up an Application Host (Client)
