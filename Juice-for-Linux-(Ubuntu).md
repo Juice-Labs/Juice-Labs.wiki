@@ -39,13 +39,13 @@ Any machine running applications that require acceleration by a remote GPU shoul
    1. Set `logFile` to a local path of your choice
 
 ### Running an application with Juice on an Application Host (Client)
-Open a shell and add the following environment variables:
+1. Open a shell and add the following environment variables:
 ```
 export VK_DRIVER_FILES=<<path>>/JuiceVlk.json
 export VK_ICD_FILENAMES=<<path>>/JuiceVlk.json
 export LD_PRELOAD=<<path>>/libjuicejuda.so
 ```
-Any application executed from here will be run through Juice: `<<application>> <<args>>`
+1. _clarify_ Any application executed from here will be run through Juice: `<<application>> <<args>>`
 
 **On the Application Host (Client), there will be a `juice.log` file stored in the location you set for the `logFile` parameter.**
 ***
