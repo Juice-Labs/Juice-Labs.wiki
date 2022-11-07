@@ -1,4 +1,4 @@
-For help or feedback, hit us up on [Juice Labs Discord](https://discord.gg/xWHXNX8b3V).
+**For help or feedback, hit us up on [Juice Labs Discord](https://discord.gg/xWHXNX8b3V).**
 
 ### Latest release of Juice for Windows
 `2022-11-03-2240-dcac5cd9`
