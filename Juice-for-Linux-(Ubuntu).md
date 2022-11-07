@@ -8,7 +8,7 @@ For help or feedback, hit us up on [Juice Labs Discord](https://discord.gg/xWHXN
 ## Juice Server (Ubuntu with NVIDIA GPU)
 ### Setting up a GPU Host (Server)
 Any machine that houses a physical GPU and is intended to provide remote GPU service to clients should be set up as a GPU Host (Server):
-1. We require NVidia driver 515.48 or more recent
+1. We require NVidia driver 515.65 or more recent
     * `sudo add-apt-repository ppa:graphics-drivers/ppa`
     * `sudo apt install nvidia-driver-515`
 1. Install CUDA toolkit 11.7
