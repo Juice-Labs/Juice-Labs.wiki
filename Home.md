@@ -6,7 +6,7 @@
 
 **[Join our Discord Server](https://discord.gg/xWHXNX8b3V) for ideas, questions, and feedback**
 
-Your use of Juice is governed by these [Terms and Conditions](https://github.com/Juice-Labs/juice-hub/wiki/Terms-and-Conditions).
+We're offering up our Community Version here for your use, which is governed by these [Terms and Conditions](https://github.com/Juice-Labs/juice-hub/wiki/Terms-and-Conditions).
 
 ## What is Juice?
 
