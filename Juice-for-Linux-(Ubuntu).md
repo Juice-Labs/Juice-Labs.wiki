@@ -16,9 +16,9 @@ Any machine that houses a physical GPU and is intended to provide remote GPU ser
     * `sudo sh cuda_11.7.1_515.65.01_linux.run --silent --toolkit`
 1. Allow access to port `43210`
 1. Open a shell in the directory that contains `JuiceServer-ubuntu-22.zip`
-1. `sudo apt install -y unzip`
-1. `unzip JuiceServer-ubuntu-22.zip -d JuiceServer`
+1. `mkdir JuiceServer`
 1. `cd JuiceServer`
+1. `tar -xf JuiceServer-ubuntu-22.zip`
 1. `./setup.sh`
 
 ### Running a GPU Host (Server)
