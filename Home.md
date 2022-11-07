@@ -42,6 +42,8 @@ Juice Server runs:
 * Inside containers
 * On machines with a physical NVIDIA GPU
 
+**Juice runs optimally when there is enough disk space on the Server to hold cached data. The cache can be cleared manually without interrupting Juice operation.** 
+
 > Operating systems need not match between Client and Server - e.g. you can run Windows Clients against an Ubuntu Server.
 
 **[Juice for Linux (Ubuntu)](https://github.com/Juice-Labs/juice-hub/wiki/Juice-for-Linux-(Ubuntu))**
