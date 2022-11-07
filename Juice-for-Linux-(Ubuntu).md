@@ -8,11 +8,11 @@ For help or feedback, hit us up on [Juice Labs Discord](https://discord.gg/xWHXN
 ## Juice Server (Ubuntu with NVIDIA GPU)
 ### Setting up a GPU Host (Server)
 Any machine that houses a physical GPU and is intended to provide remote GPU service to clients should be set up as a GPU Host (Server):
-1. _Add steps for getting CUDA_
-1. _Add steps for getting ubuntu-drivers_
-1. Make sure that NVIDIA driver version `515.48`, is installed
-    * `sudo ubuntu-drivers install nvidia-driver-515` or if you are running the server variant of Ubuntu `sudo ubuntu-drivers install nvidia-driver-515-server`
-    * or from NVIDIA - [download the 515.48 driver here](https://www.nvidia.com/Download/driverResults.aspx/189809/en-us/).
+1. We require NVidia driver 515.48 or more recent
+    * `sudo apt install nvidia-driver-515`
+1. Install CUDA toolkit 11.7
+    * `wget https://developer.download.nvidia.com/compute/cuda/11.7.1/local_installers/cuda_11.7.1_515.65.01_linux.run`
+    * `sudo sh cuda_11.7.1_515.65.01_linux.run --silent --toolkit`
 1. Allow access to port `43210`
 1. Open a shell in the directory that contains `JuiceServer-ubuntu-22.zip`
 1. `sudo apt install -y unzip`
