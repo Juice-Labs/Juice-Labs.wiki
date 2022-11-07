@@ -85,8 +85,7 @@ Arctic fox 0.022788094356656075
 juicify python pytorch/yolo.py
 ~~~
 
-Once you see the result like:
-
+When you see a result like:
 ```
 Juice GPU
 Using cache found in C:\Users\charles/.cache\torch\hub\ultralytics_yolov5_master
