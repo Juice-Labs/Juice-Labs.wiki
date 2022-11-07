@@ -20,7 +20,7 @@ Any machine that houses a physical GPU and is intended to provide remote GPU ser
 1. Allow access to port `43210`
 1. Extract `JuiceServer-windows.zip` to any directory, e.g. `JuiceServer`
 1. Open a command prompt in that directory
-1. Run `./setup.bat`
+1. Run `setup.bat`
 1. Wait for the setup to complete (3-5 minutes).
 ### Running a GPU Host (Server)
 To make the GPU Host (Server) ready to serve remote GPU to Application Hosts (Clients):
