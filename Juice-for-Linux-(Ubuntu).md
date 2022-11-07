@@ -39,13 +39,14 @@ Any machine running applications that require acceleration by a remote GPU shoul
    1. Set `logFile` to a local path of your choice
 
 ### Running an application with Juice on an Application Host (Client)
+_Charles: should we make a shell script so this doesn't have to happen explicitly?  That way Juicify matches Windows_
 Open a shell and add the following environment variables:
 ```
 export VK_DRIVER_FILES=<<path>>/JuiceVlk.json
 export VK_ICD_FILENAMES=<<path>>/JuiceVlk.json
 export LD_PRELOAD=<<path>>/libjuicejuda.so
 ```
-_clarify_ Any application executed from here will be run through Juice: `<<application>> <<args>>`
+_clarify, and use examples here - Charles merged ResNet and YOLO so they will appear in the Client dir in future builds_ Any application executed from here will be run through Juice: `<<application>> <<args>>`
 
 **On the Application Host (Client), there will be a `juice.log` file stored in the location you set for the `logFile` parameter.**
 ***
