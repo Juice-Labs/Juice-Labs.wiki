@@ -3,17 +3,13 @@ For help or feedback, hit us up on [Juice Labs Discord](https://discord.gg/xWHXN
 ### Latest release of Juice for Ubuntu
 `2022-11-03-2240-dcac5cd9`
 
-#### Download:
-
-The Juice Client software: [JuiceClient-ubuntu-22.zip](https://s3.console.aws.amazon.com/s3/object/juice-artifacts?region=us-east-2&prefix=builds/2022-11-03-2240-dcac5cd9/JuiceClient-ubuntu-20.zip)
-
-The Juice Server software: [JuiceServer-ubuntu-22.zip](https://s3.console.aws.amazon.com/s3/object/juice-artifacts?region=us-east-2&prefix=builds/2022-11-03-2240-dcac5cd9/JuiceServer-ubuntu-20.zip)
-
 ***
 
 ## Juice Server (Ubuntu with NVIDIA GPU)
 ### Setting up a GPU Host (Server)
 Any machine that houses a physical GPU and is intended to provide remote GPU service to clients should be set up as a GPU Host (Server):
+1. _Add steps for getting CUDA_
+1. _Add steps for getting ubuntu-drivers_
 1. Make sure that NVIDIA driver version `515.48`, is installed
     * `sudo ubuntu-drivers install nvidia-driver-515` or if you are running the server variant of Ubuntu `sudo ubuntu-drivers install nvidia-driver-515-server`
     * or from NVIDIA - [download the 515.48 driver here](https://www.nvidia.com/Download/driverResults.aspx/189809/en-us/).
@@ -36,13 +32,11 @@ To make the GPU Host (Server) ready to serve remote GPU to Application Hosts (Cl
 ### Setting up an Application Host (Client)
 Any machine running applications that require acceleration by a remote GPU should be set up as an Application Host (Client).
 
-Extract JuiceClient-ubuntu-22.zip to a directory, e.g. JuiceClient
 1. `cd <<path to the downloaded zip>>`
 1. `unzip <<path>>/JuiceClient-ubuntu-22.zip -d JuiceClient`
-
-Edit `juice.cfg`
-1. Set `host` to the GPU Host (Server) IP address
-1. Set `logFile` to a local path of your choice
+1. In `JuiceClient`, edit `juice.cfg`:
+   1. Set `host` to the GPU Host (Server) IP address
+   1. Set `logFile` to a local path of your choice
 
 ### Running an application with Juice on an Application Host (Client)
 Open a shell and add the following environment variables:
