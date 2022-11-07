@@ -35,14 +35,52 @@ To make the GPU Host (Server) ready to serve remote GPU to Application Hosts (Cl
 ### Setting up an Application Host (Client)
 Any machine running applications that require acceleration by a remote GPU should be set up as an Application Host (Client).
 1. Run `VC_redist.x64.exe` to install the Visual C++ runtime environment
-1. Extract `JuiceClient-windows.zip` to an easily accessible directory, e.g. `JuiceClient`
-1. Inside that directory, edit `juice.cfg` with a text editor (e.g. Notepad)
-1. In `juice.cfg`, set the `host` parameter to the IP address of the GPU Host (Server)
-1. Set `logFile` to a local path of your choice
-1. Save `juice.cfg`
+1. Extract `JuiceClient-windows.zip` to a directory - call it `JuiceClient`
+1. Inside `JuiceClient`, edit `juice.cfg` with a text editor (e.g. Notepad)
+   1. In `juice.cfg`, set the `host` parameter to the IP address of the GPU Host (Server)
+   1. Set `logFile` to a local path of your choice
+   1. Save `juice.cfg`
 
-### Running an application with Juice on an Application Host (Client)
-1. Find the full path of the application you want to launch via Juice, e.g. `C:\Users\Charles\Desktop\JuiceClient\vkcube.exe`
+### Running a sample application with Juice on an Application Host (Client)
+Run a sample image classification application ([YOLO v5](https://docs.ultralytics.com/#what-is-yolov5)) with Juice by launching it through the `juicify` command line tool:
+
+**Set up environment**
+Install [Anaconda](https://www.anaconda.com/)
+
+Open a command prompt from within the `JuiceClient` directory.  This creates an Anaconda environment and installs PyTorch and Resnet dependencies:
+
+~~~
+conda env create -n juice --file pytorch/environment.yml
+conda activate juice
+pip install -r pytorch/requirements.txt
+~~~
+
+### Run Resnet with the Juice GPU from the Anaconda Prompt:
+
+~~~
+juicify python pytorch/resnet.py
+~~~
+
+When you see a result like:
+```Juice GPU
+Using cache found in C:\Users\charles/.cache\torch\hub\pytorch_vision_v0.9.0
+Samoyed 0.7907482981681824
+Pomeranian 0.08977659046649933
+white wolf 0.0361027754843235
+keeshond 0.02681436948478222
+Arctic fox 0.022788094356656075```
+
+...you've confirmed that Juice is working for ResNet.
+
+### Run YOLO with the Juice GPU from the Anaconda Prompt:
+
+~~~
+juicify python pytorch/yolo.py
+~~~
+
+Once you see the result _???_, you've confirmed that Juice is working.
+
+### Running other applications with Juice on an Application Host (Client)
 1. Open a command prompt in your `JuiceClient` directory
 1. Run `juicify "[full application path]"`; e.g. `juicify "C:\Users\Charles\Desktop\JuiceClient\vkcube.exe"`
 
