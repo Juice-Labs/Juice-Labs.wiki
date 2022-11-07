@@ -35,8 +35,8 @@ To make the GPU Host (Server) ready to serve remote GPU to Application Hosts (Cl
 ### Setting up an Application Host (Client)
 Any machine running applications that require acceleration by a remote GPU should be set up as an Application Host (Client).
 1. Run `VC_redist.x64.exe` to install the Visual C++ runtime environment
-1. Extract `JuiceClient-windows.zip` to a directory - call it `JuiceClient`
-1. Inside `JuiceClient`, edit `juice.cfg` with a text editor (e.g. Notepad):
+1. Extract `JuiceClient-windows.zip` to a directory - call it `JuiceClient-windows`
+1. Inside `JuiceClient-windows`, edit `juice.cfg` with a text editor (e.g. Notepad):
    1. Set the `host` parameter to the IP address of the GPU Host (Server)
    1. Set the `logFile` parameter to a local path of your choice
    1. Save `juice.cfg`
@@ -48,7 +48,7 @@ Run sample image classification applications ([YOLO v5](https://docs.ultralytics
 
 Install [Anaconda](https://www.anaconda.com/)
 
-Open a command prompt from within the `JuiceClient` directory.  This creates an Anaconda environment and installs PyTorch dependencies:
+Open an Anaconda Prompt from your Start Menu. `cd` to your `JuiceClient-windows` directory.  This creates an Anaconda environment and installs PyTorch dependencies:
 
 ~~~
 conda env create -n juice --file pytorch/environment.yml
@@ -97,8 +97,8 @@ Speed: 1185.4ms pre-process, 54.8ms inference, 184.0ms NMS per image at shape (1
 ... you've confirmed that Juice is working for YOLOv5.
 
 ### Running other applications with Juice on an Application Host (Client)
-1. Open a command prompt in your `JuiceClient` directory
-1. Run `juicify "[full application path]"`; e.g. `juicify "C:\Users\Charles\Desktop\JuiceClient\vkcube.exe"`
+1. Open a command prompt in your `JuiceClient-windows` directory
+1. Run `juicify "[full application path]"`; e.g. `juicify "C:\Users\Charles\Desktop\JuiceClient-windows\vkcube.exe"`
 
 **On the Application Host (Client), there will be a `juice.log` file stored in the location you set for the `logFile` parameter.**
 
