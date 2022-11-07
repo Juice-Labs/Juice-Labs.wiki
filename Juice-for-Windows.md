@@ -46,7 +46,7 @@ Any machine running applications that require acceleration by a remote GPU shoul
    1. Save `juice.cfg`
 
 ### Running a sample application with Juice on an Application Host (Client)
-Run sample image classification applications ([YOLO v5](https://docs.ultralytics.com/#what-is-yolov5) & ResNet) with Juice by launching them through the `juicify` command line tool:
+Run sample image classification applications ([YOLO v5](https://docs.ultralytics.com/#what-is-yolov5) & [ResNet[(https://pytorch.org/hub/pytorch_vision_resnet/)) with Juice by launching them through the `juicify` command line tool:
 
 **Set up environment**
 
