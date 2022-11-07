@@ -15,6 +15,7 @@ Any machine that houses a physical GPU and is intended to provide remote GPU ser
     * `wget https://developer.download.nvidia.com/compute/cuda/11.7.1/local_installers/cuda_11.7.1_515.65.01_linux.run`
     * `sudo sh cuda_11.7.1_515.65.01_linux.run --silent --toolkit`
 1. Allow access to port `43210`
+    * `sudo ufw allow 43210`
 1. `wget << _update here_ >>`
 1. Open a shell in the directory that contains `JuiceServer-ubuntu-22.zip`
 1. `mkdir JuiceServer`
