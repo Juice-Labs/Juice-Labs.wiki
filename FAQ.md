@@ -1,0 +1,15 @@
+### Can I run the Juice Client and Juice Server on the same machine just to try it out?
+
+_Yes, this is called Loopback Mode.  Just point the client to_ `127.0.0.1`_.  Of course the machine will need a physical GPU to act as a Juice Server._
+
+### Can I run the Juice Client inside a virtual machine or a container?
+
+_Yes._
+
+### Can I run the Juice Server inside a virtual machine or a container?
+
+_Yes, as long as the server software has access to the attached physical GPU._
+
+### Does anything about the Juice Client and Juice Server operating environments need to match?
+
+_No, you can run any combination of Client and Server (Windows or Ubuntu, physical machines or VMs or containers) - the Juice communication protocol between the Client and Server is always the same, so the systems do not need to match._
