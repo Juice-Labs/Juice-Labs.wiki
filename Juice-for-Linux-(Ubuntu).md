@@ -36,24 +36,22 @@ To make the GPU Host (Server) ready to serve remote GPU to Application Hosts (Cl
 ### Setting up an Application Host (Client)
 Any machine running applications that require acceleration by a remote GPU should be set up as an Application Host (Client).
 
-Install libstdc++-10
-1. `add-apt-repository ppa:ubuntu-toolchain-r/test`
-1. `apt install -y libstdc++-10-dev`
-
-Extract JuiceClient-ubuntu-22.zip
+Extract JuiceClient-ubuntu-22.zip to a directory, e.g. JuiceClient
 1. `cd <<path to the downloaded zip>>`
-1. `unzip <<path>>/JuiceClient-ubuntu-22.zip`
-
-Add Juice path to `LD_LIBRARY_PATH`
-1. `export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:<<path>>`
+1. `unzip <<path>>/JuiceClient-ubuntu-22.zip -d JuiceClient`
 
 Edit `juice.cfg`
 1. Set `host` to the GPU Host (Server) IP address
 1. Set `logFile` to a local path of your choice
 
 ### Running an application with Juice on an Application Host (Client)
-1. `export LD_PRELOAD=<<path>>/libjuicejuda.so`
-1. Any application executed from here will be run through Juice: `<<application>> <<args>>`
+Open a shell and add the following environment variables:
+```
+export VK_DRIVER_FILES=<<path>>/JuiceVlk.json
+export VK_ICD_FILENAMES=<<path>>/JuiceVlk.json
+export LD_PRELOAD=<<path>>/libjuicejuda.so
+```
+Any application executed from here will be run through Juice: `<<application>> <<args>>`
 
 **On the Application Host (Client), there will be a `juice.log` file stored in the location you set for the `logFile` parameter.**
 ***
