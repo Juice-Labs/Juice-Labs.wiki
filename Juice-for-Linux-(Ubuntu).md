@@ -14,6 +14,7 @@ Any machine that houses a physical GPU and is intended to provide remote GPU ser
     * `sudo add-apt-repository ppa:graphics-drivers/ppa`
     * `sudo apt install nvidia-driver-515`
 1. Reboot
+    * `sudo reboot`
 1. Install CUDA toolkit 11.7
     * `wget https://developer.download.nvidia.com/compute/cuda/11.7.1/local_installers/cuda_11.7.1_515.65.01_linux.run`
     * `sudo sh cuda_11.7.1_515.65.01_linux.run --silent --toolkit`
