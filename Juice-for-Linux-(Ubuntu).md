@@ -32,8 +32,6 @@ To make the GPU Host (Server) ready to serve remote GPU to Application Hosts (Cl
 1. Run `./run.sh`
 1. Note the IP address of the GPU Host (Server)
 
-**On the GPU Host (Server), there will be one log file for each Application Host (Client) that connects. These are stored in the `agent/log` directory relative to where the server is installed e.g. `JuiceServer/agent/log`.**
-
 ## Juice Client (Ubuntu)
 ### Setting up an Application Host (Client)
 Any machine running applications that require acceleration by a remote GPU should be set up as an Application Host (Client).
@@ -98,14 +96,5 @@ Speed: 1185.4ms pre-process, 54.8ms inference, 184.0ms NMS per image at shape (1
 ```
 ... you've confirmed that Juice is working for YOLOv5.
 
-### Running an application with Juice on an Application Host (Client)
-_Charles: should we make a shell script so this doesn't have to happen explicitly?  That way Juicify matches Windows_
-Open a shell and add the following environment variables:
-```
-export VK_DRIVER_FILES=<<path>>/JuiceVlk.json
-export VK_ICD_FILENAMES=<<path>>/JuiceVlk.json
-export LD_PRELOAD=<<path>>/libjuicejuda.so
-```
-_??_ Any application executed from here will be run through Juice: `<<application>> <<args>>`
-
-**On the Application Host (Client), there will be a `juice.log` file stored in the location you set for the `logFile` parameter.**
+### Running other applications with Juice on an Application Host (Client)
+In the JuiceClient directory, run `./juicify [path to program executable]`; e.g. `./juicify python pytorch/resnet.py`
