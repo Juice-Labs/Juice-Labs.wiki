@@ -21,7 +21,6 @@ Any machine that houses a physical GPU and is intended to provide remote GPU ser
 1. Allow access to port `43210`
     * `sudo ufw allow 43210`
 1. `wget https://juice-us-east-2.s3.us-east-2.amazonaws.com/JuiceServer-ubuntu-22.tar.gz`
-1. `cd <<path to the downloaded zip>>`
 1. `mkdir JuiceServer`
 1. `cd JuiceServer`
 1. `tar -xf ../JuiceServer-ubuntu-22.tar.gz`
@@ -40,8 +39,9 @@ To make the GPU Host (Server) ready to serve remote GPU to Application Hosts (Cl
 Any machine running applications that require acceleration by a remote GPU should be set up as an Application Host (Client).
 
 1. `wget https://juice-us-east-2.s3.us-east-2.amazonaws.com/JuiceClient-ubuntu-22.tar.gz`
-1. `cd <<path to the downloaded zip>>`
-1. `unzip <<path>>/JuiceClient-ubuntu-22.zip -d JuiceClient`
+1. `mkdir JuiceClient`
+1. `cd JuiceClient`
+1. `tar -xf ../JuiceClient-ubuntu-22.tar.gz`
 1. In `JuiceClient`, edit `juice.cfg`:
    * Set `host` to the GPU Host (Server) IP address
    * Set `logFile` to a local path of your choice
