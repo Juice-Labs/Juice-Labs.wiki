@@ -75,9 +75,3 @@ SUPPORTED (BETA):
 
 * [vkcube](https://github.com/krh/vkcube) - a simple spinning-cube application (included with your Juice Client software) for confirming that Juice is set up properly end-to-end
 * [Superposition](https://benchmark.unigine.com/superposition) - a gaming benchmark & performance test
-
-***
-
-**[Join our Discord Server](https://discord.gg/xWHXNX8b3V) for ideas, questions, and feedback**
-
-https://www.juicelabs.co/
