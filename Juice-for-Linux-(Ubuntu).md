@@ -64,7 +64,7 @@ pip install -r pytorch/requirements.txt
 **Run ResNet sample via Juice Remote GPU from the Anaconda Prompt:**
 
 ~~~
-juicify python pytorch/resnet.py
+./juicify python pytorch/resnet.py
 ~~~
 
 When you see a result like:
@@ -83,7 +83,7 @@ Arctic fox 0.022788094356656075
 **Run YOLOv5 sample via Juice Remote GPU from the Anaconda Prompt:**
 
 ~~~
-juicify python pytorch/yolo.py
+./juicify python pytorch/yolo.py
 ~~~
 
 When you see a result like:
