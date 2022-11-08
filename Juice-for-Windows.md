@@ -22,28 +22,23 @@ The Juice Server software: _add link_ [JuiceServer-windows.zip](https://juice-us
 Any machine that houses a physical GPU and is intended to provide remote GPU service to clients should be set up as a GPU Host (Server):
 1. Make sure that NVIDIA driver version `516.59`, is installed ([download the 516.59 driver here](https://www.nvidia.com/Download/driverResults.aspx/190552/en-us/)).
 1. Allow access to port `43210`
-1. Extract `JuiceServer-windows.zip` to any directory, e.g. `JuiceServer-windows`
+1. Extract `JuiceServer-windows.zip` to any directory, e.g. `JuiceServer`
 1. Open a command prompt in that directory
 1. Run `setup.bat`
 1. Wait for the setup to complete (3-5 minutes).
 ### Running a GPU Host (Server)
 To make the GPU Host (Server) ready to serve remote GPU to Application Hosts (Clients):
-1. Open a command prompt in the same directory, e.g. `JuiceServer-windows`
+1. Open a command prompt in the same directory, e.g. `JuiceServer`
 1. Run `run.bat`
 1. Leave the resulting window open
 1. Note the IP address of the GPU Host (Server)
-
-**On the GPU Host (Server), there will be one log file for each Application Host (Client) that connects, stored in `JuiceServer-windows\agent\log`.**
 
 ## Juice Client (Windows)
 ### Setting up an Application Host (Client)
 Any machine running applications that require acceleration by a remote GPU should be set up as an Application Host (Client).
 1. Run `VC_redist.x64.exe` to install the Visual C++ runtime environment
 1. Extract `JuiceClient-windows.zip` to a directory - call it `JuiceClient-windows`
-1. Inside `JuiceClient-windows`, edit `juice.cfg` with a text editor (e.g. Notepad):
-   1. Set the `host` parameter to the IP address of the GPU Host (Server)
-   1. Set the `logFile` parameter to a local path of your choice
-   1. Save `juice.cfg`
+1. Inside `JuiceClient-windows`, edit `juice.cfg` with a text editor (e.g. Notepad) to set the `host` parameter to the IP address of the GPU Host (Server)
 
 ### Running a sample application with Juice on an Application Host (Client)
 Run sample image classification applications ([YOLO v5](https://docs.ultralytics.com/#what-is-yolov5) & [ResNet](https://pytorch.org/hub/pytorch_vision_resnet/)) with Juice by launching them through the `juicify` command line tool:
