@@ -21,7 +21,7 @@ Any machine that houses a physical GPU and is intended to provide remote GPU ser
 1. Allow access to port `43210`
     * `sudo ufw allow 43210`
 1. `wget https://juice-us-east-2.s3.us-east-2.amazonaws.com/JuiceServer-ubuntu-22.tar.gz`
-1. Open a shell in the directory that contains `JuiceServer-ubuntu-22.tar.gz`
+1. `cd <<path to the downloaded zip>>`
 1. `mkdir JuiceServer`
 1. `cd JuiceServer`
 1. `tar -xf ../JuiceServer-ubuntu-22.tar.gz`
