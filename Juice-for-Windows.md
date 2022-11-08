@@ -20,7 +20,7 @@ The Juice Server software: _add link_ [JuiceServer-windows.zip](https://juice-us
 ## Juice Server (Windows with NVIDIA GPU)
 ### Setting up a GPU Host (Server)
 Any machine that houses a physical GPU and is intended to provide remote GPU service to clients should be set up as a GPU Host (Server):
-1. Make sure that NVIDIA driver version `516.59`, is installed ([download the 516.59 driver here](https://www.nvidia.com/Download/driverResults.aspx/190552/en-us/)).
+1. Make sure that NVIDIA driver version `516.59` or later is installed ([download the 516.59 driver here](https://www.nvidia.com/Download/driverResults.aspx/190552/en-us/)).
 1. Allow access to port `43210`
 1. Extract `JuiceServer-windows.zip` to any directory, e.g. `JuiceServer`
 1. Open a command prompt in that directory
