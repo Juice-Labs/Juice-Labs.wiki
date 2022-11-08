@@ -42,18 +42,16 @@ Any machine running applications that require acceleration by a remote GPU shoul
 1. `mkdir JuiceClient`
 1. `cd JuiceClient`
 1. `tar -xf ../JuiceClient-ubuntu-22.tar.gz`
-1. In `JuiceClient`, edit `juice.cfg`:
-   * Set `host` to the GPU Host (Server) IP address
-   * Set `logFile` to a local path of your choice
+1. In `JuiceClient`, edit `juice.cfg` to set `host` to the GPU Host (Server) IP address
 
 ### Running a sample application with Juice on an Application Host (Client)
 Run sample image classification applications ([YOLOv5](https://docs.ultralytics.com/#what-is-yolov5) & [ResNet](https://pytorch.org/hub/pytorch_vision_resnet/)) with Juice by launching them through the `juicify` command line tool:
 
 **Set up environment**
 
-Install [Anaconda](https://www.anaconda.com/)
+Install [Anaconda](https://www.anaconda.com/). You will need to re-open your shell after installation.
 
-Open an Anaconda Prompt from your Start Menu. `cd` to your `JuiceClient-ubuntu` directory.  This creates an Anaconda environment and installs PyTorch dependencies:
+This creates an Anaconda environment and installs PyTorch dependencies:
 
 ~~~
 conda env create -n juice --file pytorch/environment.yml
