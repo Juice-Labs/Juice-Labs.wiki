@@ -97,5 +97,3 @@ Speed: 1185.4ms pre-process, 54.8ms inference, 184.0ms NMS per image at shape (1
 ### Running other applications with Juice on an Application Host (Client)
 1. Open a command prompt in your `JuiceClient-windows` directory
 1. Run `juicify "[full application path]"`; e.g. `juicify "C:\Users\Charles\Desktop\JuiceClient-windows\vkcube.exe"`
-
-**On the Application Host (Client), there will be a `juice.log` file stored in the location you set for the `logFile` parameter.**
