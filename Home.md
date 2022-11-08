@@ -41,8 +41,7 @@ Juice Server runs:
 * On physical machines or VMs
 * Inside containers
 * On machines with a physical NVIDIA GPU
-
-**Juice runs optimally when there is enough disk space on the Server to hold cached data. The disk space need will vary based on your use case, but starting with 50GB+ is a good idea. [The cache can be cleared manually](https://github.com/Juice-Labs/Juice-Labs/wiki/FAQ#im-running-out-of-disk-space---how-can-i-clear-part-of-the-juice-server-cache) without interrupting Juice operation.** 
+* Best when there is enough disk space on the Server to hold cached data. The disk space need will vary based on your use case, but starting with 50GB+ is a good idea. [The cache can be cleared manually](https://github.com/Juice-Labs/Juice-Labs/wiki/FAQ#im-running-out-of-disk-space---how-can-i-clear-part-of-the-juice-server-cache) without interrupting Juice operation. 
 
 > Operating systems need not match between Client and Server - e.g. you can run Windows Clients against an Ubuntu Server.
 
