@@ -107,3 +107,5 @@ Speed: 1185.4ms pre-process, 54.8ms inference, 184.0ms NMS per image at shape (1
 
 ***
 For help or feedback, hit us up on [Juice Labs Discord](https://discord.gg/xWHXNX8b3V).
+
+https://www.juicelabs.co/
