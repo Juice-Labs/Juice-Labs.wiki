@@ -21,3 +21,7 @@ _Yes, as long as the server software has access to the attached physical GPU._
 ### Does anything about the Juice Client and Juice Server operating environments need to match?
 
 _No, you can run any combination of Client and Server (Windows or Ubuntu, physical machines or VMs or containers) - the Juice communication protocol between the Client and Server is always the same, so the systems do not need to match._
+
+### I'm running out of disk space - how can I clear (part of) the Juice Server cache?
+
+_In_ `JuiceServer-*\agent\juicecache` _, you will see a directory for each application you've tried via Juice. You can safely clear or remove these directories, and the cache will refill as needed through usage._
