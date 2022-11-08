@@ -31,13 +31,13 @@ GPU capacity is increasingly critical to major trends in computing, but its use 
 ### Systems
 Juice supports 64-bit architectures, operating systems, and applications.
 
-Juice Client runs:
-* On Windows or Ubuntu 22 operating systems
+Juice Client (the software needing a GPU) runs:
+* On Windows 10+ or Ubuntu 22 operating systems
 * On physical machines or VMs
 * Inside containers
 
-Juice Server runs:
-* On Windows or Ubuntu 22 operating systems
+Juice Server (the software sharing up a GPU) runs:
+* On Windows 10+ or Ubuntu 22 operating systems
 * On physical machines or VMs
 * Inside containers
 * On machines with a physical NVIDIA GPU
@@ -63,15 +63,17 @@ So Juice can be deployed in any environment -- in-home, on-prem, edge, hybrid, c
 
 SUPPORTED (BETA):
 
-Training and inference for models implemented in PyTorch or TensorFlow, like:
+Training and inference for models implemented in PyTorch or TensorFlow running on top of CUDA, like:
 * ResNet
 * YOLOv5
 * Stable Diffusion (e.g. https://github.com/AUTOMATIC1111/stable-diffusion-webui)
 * ... or try something else on https://pytorch.org/hub/, and [let us know how it goes!](https://discord.gg/xWHXNX8b3V)
+* Compute APIs supported are: CUDA and Optix
 
 #### Graphics (Windows only)
 
 SUPPORTED (BETA):
 
-* [vkcube](https://github.com/krh/vkcube) - a simple spinning-cube application (included with your Juice Client software) for confirming that Juice is set up properly end-to-end
-* [Superposition](https://benchmark.unigine.com/superposition) - a gaming benchmark & performance test
+* [vkcube](https://github.com/krh/vkcube) (Vulkan) - a simple spinning-cube application (included with your Juice Client software) for confirming that Juice is set up properly end-to-end
+* [Superposition](https://benchmark.unigine.com/superposition) (DX11/OpenGL) - a gaming benchmark & performance test
+* Graphics APIs supported are: DX11/DX12/Vulkan/OpenGL
