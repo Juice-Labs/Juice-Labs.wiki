@@ -111,3 +111,5 @@ _??_ Any application executed from here will be run through Juice: `<<applicatio
 **On the Application Host (Client), there will be a `juice.log` file stored in the location you set for the `logFile` parameter.**
 ***
 For help or feedback, hit us up on the [Juice Labs Discord Server](https://discord.gg/xWHXNX8b3V).
+
+https://www.juicelabs.co/
