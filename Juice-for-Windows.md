@@ -60,7 +60,7 @@ conda activate juice
 pip install -r pytorch/requirements.txt
 ~~~
 
-**Run Resnet with the Juice GPU from the Anaconda Prompt:**
+**Run ResNet sample via Juice Remote GPU from the Anaconda Prompt:**
 
 ~~~
 juicify python pytorch/resnet.py
@@ -79,7 +79,7 @@ Arctic fox 0.022788094356656075
 
 ...you've confirmed that Juice is working for ResNet.
 
-**Run YOLO with the Juice GPU from the Anaconda Prompt:**
+**Run YOLOv5 sample via Juice Remote GPU from the Anaconda Prompt:**
 
 ~~~
 juicify python pytorch/yolo.py
