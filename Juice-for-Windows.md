@@ -106,6 +106,6 @@ Speed: 1185.4ms pre-process, 54.8ms inference, 184.0ms NMS per image at shape (1
 **On the Application Host (Client), there will be a `juice.log` file stored in the location you set for the `logFile` parameter.**
 
 ***
-For help or feedback, hit us up on [Juice Labs Discord](https://discord.gg/xWHXNX8b3V).
+For help or feedback, hit us up on the [Juice Labs Discord](https://discord.gg/xWHXNX8b3V).
 
 https://www.juicelabs.co/
