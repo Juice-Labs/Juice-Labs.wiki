@@ -65,15 +65,16 @@ So Juice can be deployed in any environment -- in-home, on-prem, edge, hybrid, c
 SUPPORTED (BETA):
 
 Training and inference for models implemented in PyTorch or TensorFlow, like:
-* Resnet
+* ResNet
+* YOLOv5
 * Stable Diffusion (e.g. https://github.com/AUTOMATIC1111/stable-diffusion-webui)
-* ... or try anything on https://pytorch.org/hub/, and [let us know how it goes!](https://discord.gg/xWHXNX8b3V)
+* ... or try something else on https://pytorch.org/hub/, and [let us know how it goes!](https://discord.gg/xWHXNX8b3V)
 
 #### Graphics (Windows only)
 
 SUPPORTED (BETA):
 
-* [vkcube](https://github.com/krh/vkcube) - a simple spinning-cube application for confirming that Juice is set up properly end-to-end
+* [vkcube](https://github.com/krh/vkcube) - a simple spinning-cube application (included with your Juice Client software) for confirming that Juice is set up properly end-to-end
 * [Superposition](https://benchmark.unigine.com/superposition) - a gaming benchmark & performance test
 
 ***
