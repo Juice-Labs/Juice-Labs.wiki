@@ -21,7 +21,7 @@ Any machine running applications that require acceleration by a remote GPU shoul
 These instructions specifically start from scratch so Juice can be added in to other Dockerfiles.
 
 1. `apt update`
-1. `apt install wget`
+1. `apt install wget libvulkan1`
 1. `wget https://juice-us-east-2.s3.us-east-2.amazonaws.com/JuiceClient-ubuntu-22.tar.gz`
 1. `mkdir JuiceClient`
 1. `cd JuiceClient`
