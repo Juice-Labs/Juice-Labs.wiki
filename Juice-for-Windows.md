@@ -3,7 +3,7 @@
 ### Latest release of Juice for Windows
 `2022-11-03-2240-dcac5cd9`
 
-Your use of Juice is governed by these [Terms and Conditions](https://github.com/Juice-Labs/juice-hub/wiki/Terms-and-Conditions).
+We're offering up our Community Version here for your use, which is governed by these [Terms and Conditions](https://github.com/Juice-Labs/juice-hub/wiki/Terms-and-Conditions).
 
 ***
 
