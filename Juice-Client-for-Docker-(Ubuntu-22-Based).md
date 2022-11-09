@@ -1,7 +1,7 @@
 **For help or feedback, hit us up on the [Juice Labs Discord](https://discord.gg/xWHXNX8b3V).**
 
 ### Latest release of Juice for Ubuntu 22
-`2022-11-08-0427-05523754`
+`2022-11-09-0259-1eca2699`
 
 We're offering up our Community Version here for your use, which is governed by these [Terms and Conditions](https://github.com/Juice-Labs/juice-hub/wiki/Terms-and-Conditions).
 
@@ -22,7 +22,7 @@ These instructions specifically start from scratch so Juice can be added in to o
 
 1. `apt update`
 1. `apt install wget libvulkan1 libgl1 libglib2.0-0`
-1. `wget https://juice-us-east-2.s3.us-east-2.amazonaws.com/JuiceClient-ubuntu-22.tar.gz`
+1. `wget https://github.com/Juice-Labs/Juice-Labs/releases/download/2022-11-09-0259-1eca2699/JuiceClient-ubuntu-22.tar.gz`
 1. `mkdir JuiceClient`
 1. `cd JuiceClient`
 1. `tar -xf ../JuiceClient-ubuntu-22.tar.gz`
