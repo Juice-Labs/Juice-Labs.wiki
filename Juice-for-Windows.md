@@ -1,7 +1,7 @@
 **For help or feedback, hit us up on the [Juice Labs Discord](https://discord.gg/xWHXNX8b3V).**
 
 ### Latest release of Juice for Windows
-`2022-11-08-0427-05523754`
+`2022-11-09-0259-1eca2699`
 
 We're offering up our Community Version here for your use, which is governed by these [Terms and Conditions](https://github.com/Juice-Labs/juice-hub/wiki/Terms-and-Conditions).
 
