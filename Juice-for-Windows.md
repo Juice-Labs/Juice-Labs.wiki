@@ -36,7 +36,7 @@ To make the GPU Host (Server) ready to serve remote GPU to Application Hosts (Cl
 ## Juice Client (Windows)
 ### Setting up an Application Host (Client)
 Any machine running applications that require acceleration by a remote GPU should be set up as an Application Host (Client).
-1. Run `VC_redist.x64.exe` to install the Visual C++ runtime environment
+1. Run `VC_redist.x64.exe` [(Download)](https://aka.ms/vs/17/release/vc_redist.x64.exe) to install the Visual C++ runtime environment
 1. Extract `JuiceClient-windows.zip` to a directory - call it `JuiceClient-windows`
 1. Inside `JuiceClient-windows`, edit `juice.cfg` with a text editor (e.g. Notepad) to set the `host` parameter to the IP address of the GPU Host (Server)
 
