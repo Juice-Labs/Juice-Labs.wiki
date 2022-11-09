@@ -26,6 +26,10 @@ _No, you can run any combination of Client and Server (Windows or Ubuntu, physic
 
 _In_ `JuiceServer-*\agent\juicecache` _, you will see a directory for each application you've tried via Juice. You can safely clear or remove these directories, and the cache will refill as needed through usage._
 
+### Is there a way to aggregate or manage multiple GPU instances at once?
+
+_Yes, watch this space for imminent developments!_
+
 ### Where do I find logs?
 
 | OS | Client/Server | Log location |
