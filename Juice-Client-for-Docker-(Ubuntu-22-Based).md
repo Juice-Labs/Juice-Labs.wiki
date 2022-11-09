@@ -8,7 +8,7 @@ We're offering up our Community Version here for your use, which is governed by 
 ***
 
 ## Juice Server
-Please see either [Juice Server for Linux](https://github.com/Juice-Labs/Juice-Labs/wiki/Juice-for-Linux-(Ubuntu-22)) or [Juice Server for Windows](https://github.com/Juice-Labs/Juice-Labs/wiki/Juice-for-Windows)
+Please see either [Juice Server for Linux](https://github.com/Juice-Labs/Juice-Labs/wiki/Juice-for-Linux-(Ubuntu-22)#juice-server-ubuntu-with-nvidia-gpu) or [Juice Server for Windows](https://github.com/Juice-Labs/Juice-Labs/wiki/Juice-for-Windows#juice-server-windows-with-nvidia-gpu)
 
 ## Juice Client (Ubuntu)
 ### Setting up an Application Host (Client)
