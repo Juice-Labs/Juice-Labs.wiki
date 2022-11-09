@@ -13,7 +13,7 @@ The Visual C++ runtime: [vc_redist.x64.exe](https://aka.ms/vs/17/release/vc_redi
 
 The Juice Client software: [JuiceClient-windows.zip](https://juice-us-east-2.s3.us-east-2.amazonaws.com/JuiceClient-windows.zip)
 
-The Juice Server software: _add link_ [JuiceServer-windows.zip](https://juice-us-east-2.s3.us-east-2.amazonaws.com/JuiceServer-windows.zip)
+The Juice Server software: [JuiceServer-windows.zip](https://juice-us-east-2.s3.us-east-2.amazonaws.com/JuiceServer-windows.zip)
 
 ***
 
