@@ -1,6 +1,6 @@
 # Welcome to Juice GPU-over-IP
 
-**[Juice for Linux (Ubuntu)](https://github.com/Juice-Labs/juice-hub/wiki/Juice-for-Linux-(Ubuntu))**
+**[Juice for Linux (Ubuntu)](https://github.com/Juice-Labs/juice-hub/wiki/Juice-for-Linux-(Ubuntu-22))**
 
 **[Juice for Windows](https://github.com/Juice-Labs/juice-hub/wiki/Juice-for-Windows)**
 
