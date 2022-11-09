@@ -36,6 +36,8 @@ To make the GPU Host (Server) ready to serve remote GPU to Application Hosts (Cl
 ### Setting up an Application Host (Client)
 Any machine running applications that require acceleration by a remote GPU should be set up as an Application Host (Client).
 
+1. `sudo apt update`
+1. `sudo apt install libvulkan1 libgl1 libglib2.0-0`
 1. `wget https://juice-us-east-2.s3.us-east-2.amazonaws.com/JuiceClient-ubuntu-22.tar.gz`
 1. `mkdir JuiceClient`
 1. `cd JuiceClient`
