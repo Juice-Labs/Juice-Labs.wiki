@@ -1,3 +1,5 @@
+
+![Juice Logo](https://p198.p4.n0.cdn.getcloudapp.com/items/Jru8KW5r/e0c3cb8e-9175-4a44-a8e4-e373a775b995.png?v=9bd38bca5ef40f4e132c1fc0338878ce)
 # Welcome to Juice GPU-over-IP
 
 **[Juice for Linux (Ubuntu)](https://github.com/Juice-Labs/juice-hub/wiki/Juice-for-Linux-(Ubuntu-22))**
