@@ -66,8 +66,8 @@ So Juice can be deployed in any environment -- in-home, on-prem, edge, hybrid, c
 TRY:
 
 Inference or training for models implemented in PyTorch or TensorFlow running on top of CUDA, like:
-* ResNet
-* YOLOv5
+* ResNet ([Ubuntu](https://github.com/Juice-Labs/Juice-Labs/wiki/Juice-for-Linux-(Ubuntu-22)#running-a-sample-application-with-juice-on-an-application-host-client)) ([Win](https://github.com/Juice-Labs/Juice-Labs/wiki/Juice-for-Windows#running-a-sample-application-with-juice-on-an-application-host-client))
+* YOLOv5 ([Ubuntu](https://github.com/Juice-Labs/Juice-Labs/wiki/Juice-for-Linux-(Ubuntu-22)#running-a-sample-application-with-juice-on-an-application-host-client)) ([Win](https://github.com/Juice-Labs/Juice-Labs/wiki/Juice-for-Windows#running-a-sample-application-with-juice-on-an-application-host-client))
 * Stable Diffusion (e.g. https://github.com/AUTOMATIC1111/stable-diffusion-webui)
 * ... or try something else on https://pytorch.org/hub/, and [let us know how it goes!](https://discord.gg/xWHXNX8b3V)
 * Compute APIs supported are: CUDA and Optix
