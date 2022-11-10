@@ -63,9 +63,9 @@ So Juice can be deployed in any environment -- in-home, on-prem, edge, hybrid, c
 
 #### ML / AI (Ubuntu or Windows)
 
-SUPPORTED (BETA):
+TRY:
 
-Training and inference for models implemented in PyTorch or TensorFlow running on top of CUDA, like:
+Inference or training for models implemented in PyTorch or TensorFlow running on top of CUDA, like:
 * ResNet
 * YOLOv5
 * Stable Diffusion (e.g. https://github.com/AUTOMATIC1111/stable-diffusion-webui)
@@ -74,7 +74,7 @@ Training and inference for models implemented in PyTorch or TensorFlow running o
 
 #### Graphics (Windows only)
 
-SUPPORTED (BETA):
+TRY:
 
 * [vkcube](https://github.com/krh/vkcube) (Vulkan) - a simple spinning-cube application (included with your Juice Client software) for confirming that Juice is set up properly end-to-end
 * [Superposition](https://benchmark.unigine.com/superposition) (DX11/OpenGL) - a gaming benchmark & performance test
