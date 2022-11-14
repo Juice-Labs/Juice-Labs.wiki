@@ -1,7 +1,6 @@
 **For help or feedback, hit us up on the [Juice Labs Discord](https://discord.gg/xWHXNX8b3V).**
 
-### Latest release of Juice for Windows
-`2022-11-09-0259-1eca2699`
+**Download the latest release from [https://github.com/Juice-Labs/Juice-Labs/releases/latest](https://github.com/Juice-Labs/Juice-Labs/releases/latest).**
 
 We're offering up our Community Version here for your use, which is governed by these [Terms and Conditions](https://github.com/Juice-Labs/juice-hub/wiki/Terms-and-Conditions).
 
@@ -11,9 +10,9 @@ We're offering up our Community Version here for your use, which is governed by 
 
 The Visual C++ runtime: [vc_redist.x64.exe](https://aka.ms/vs/17/release/vc_redist.x64.exe)
 
-The Juice Client software: [JuiceClient-windows.zip](https://github.com/Juice-Labs/Juice-Labs/releases/download/2022-11-09-0259-1eca2699/JuiceClient-windows.zip)
+The Juice Client software: [JuiceClient-windows.zip](https://github.com/Juice-Labs/Juice-Labs/releases/latest/JuiceClient-windows.zip)
 
-The Juice Server software: [JuiceServer-windows.zip](https://github.com/Juice-Labs/Juice-Labs/releases/download/2022-11-09-0259-1eca2699/JuiceServer-windows.zip)
+The Juice Server software: [JuiceServer-windows.zip](https://github.com/Juice-Labs/Juice-Labs/releases/latest/JuiceServer-windows.zip)
 
 ***
 
