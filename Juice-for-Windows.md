@@ -10,9 +10,9 @@ We're offering up our Community Version here for your use, which is governed by 
 
 The Visual C++ runtime: [vc_redist.x64.exe](https://aka.ms/vs/17/release/vc_redist.x64.exe)
 
-The Juice Client software: [JuiceClient-windows.zip](https://github.com/Juice-Labs/Juice-Labs/releases/latest/JuiceClient-windows.zip)
+The Juice Client software: [JuiceClient-windows.zip](https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceClient-windows.zip)
 
-The Juice Server software: [JuiceServer-windows.zip](https://github.com/Juice-Labs/Juice-Labs/releases/latest/JuiceServer-windows.zip)
+The Juice Server software: [JuiceServer-windows.zip](https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceServer-windows.zip)
 
 ***
 
