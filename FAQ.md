@@ -41,10 +41,10 @@ _Yes, watch this space for imminent developments!_
 
 | OS | Client/Server | Log location |
 |:---:|:---:|---|
-|Ubuntu|Client|`juice.log`*|
-|Ubuntu|Server|`/agent/log/juice.log`|
-|Windows|Client|`juice.log`*|
-|Windows|Server|`/agent/log/juice.log`|
+|Ubuntu|Client|`/juice.log`*|
+|Ubuntu|Server|`/agent/log/`|
+|Windows|Client|`/juice.log`*|
+|Windows|Server|`/agent/log/`|
 
 _*alternate locations for client log can be configured in the `logFile` parameter in `juice.cfg`_
 
