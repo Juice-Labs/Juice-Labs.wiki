@@ -1,10 +1,17 @@
-### How can I get help?
+### How can I get help or provide feedback?
 
-_Join the [Juice Labs Discord Server](https://discord.gg/xWHXNX8b3V), and ask in the #questions channel._
+_Join the [Juice Labs Discord Server](https://discord.gg/xWHXNX8b3V), and ask in the #feedback-and-questions channel._
 
-### How can I provide feedback?
+### What uses are supported by Juice across operating systems?
 
-_Join the [Juice Labs Discord Server](https://discord.gg/xWHXNX8b3V), and post in the #feedback channel._
+| Client <--> Server | Supported APIs / Use Cases |
+|:---:|:---:|
+|Ubuntu <--> Ubuntu|CUDA only (ML/AI/HPC)*|
+|Ubuntu <--> Windows|CUDA only (ML/AI/HPC)*|
+|Windows <--> Windows|CUDA + Graphics|
+|Windows <--> Ubuntu|CUDA + Graphics|
+
+_*Basically, we aren't targeting support for graphical applications running on Linux because there is very little demand for this - but we cover everything else. You CAN run graphical applications on Windows vs. a Linux server._
 
 ### What are the network requirements for operating Juice?
 
