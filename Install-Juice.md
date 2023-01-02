@@ -15,7 +15,7 @@ Install the Juice client software on any machine with applications that require 
 
 **Install the latest Juice server for Windows:**
 
-1. Download the [latest Juice server for Windows](https://github.com/Juice-Labs/Juice-Labs/releases/latest/JuiceServer-windows.zip)
+1. Download the [latest Juice server for Windows](https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceServer-windows.zip)
 2. Extract `JuiceServer-windows.zip` to a directory, e.g. `JuiceServer`
 3. Run `setup.bat`
 
@@ -99,7 +99,7 @@ NOTE:  Juice caches data on the server to reduce network traffic when loading.  
 
 **Download and extract the latest Juice client:**
 
-1. Download the [latest Juice client for Windows](https://github.com/Juice-Labs/Juice-Labs/releases/latest/JuiceClient-windows.zip)
+1. Download the [latest Juice client for Windows](https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceClient-windows.zip)
 2. Extract `JuiceClient-windows.zip` to a directory, e.g. `JuiceClient`
 
 **Configure the server to connect to:**
@@ -123,7 +123,7 @@ sudo apt install libvulkan1 libgl1 libglib2.0-0
 
 **Download and extract the latest Juice client:**
 
-1. Download the [latest Juice client for Linux](https://github.com/Juice-Labs/Juice-Labs/releases/latest/JuiceClient-ubuntu-18.tar.gz)
+1. Download the [latest Juice client for Linux](https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceClient-ubuntu-18.tar.gz)
 2. Extract `JuiceClient-ubuntu-18.tar.gz` to a directory, e.g. `JuiceClient`
 
 For example:
