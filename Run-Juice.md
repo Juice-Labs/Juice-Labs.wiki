@@ -184,7 +184,7 @@ Speed: 1185.4ms pre-process, 54.8ms inference, 184.0ms NMS per image at shape (1
 
 ## Stable Diffusion
 
-Setup [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui):
+Set up [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui):
 
 1. Install Python 3.10.6
 2. Install Git
