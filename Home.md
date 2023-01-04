@@ -15,7 +15,7 @@ Juice is **GPU-over-IP**: client/server software that allows GPUs to be used ove
 
 Client applications are unaware that the physical GPU is remote and **no modifications are necessary to application software**.  Juice client and server software runs equally well on **physical machines**, **VMs**, and **containers** on both **Linux** and **Windows**.  The only hard requirements are a GPU to serve and a network connection between the client and server.
 
-Once Juice is installed launching an application to use remote GPU is as simple as running it through our command line tool `juicify`.  For example:
+Once Juice is installed, launching an application to use remote GPU is as simple as running it through our command line tool `juicify`.  For example:
 
 - Run [3DMark](https://www.3dmark.com/) with `juicify "C:\Program Files\UL\3DMark\3DMark.exe"`
 - Run [PyTorch](https://pytorch.org/)-based inference with `juicify python pytorch/resnet.py`
