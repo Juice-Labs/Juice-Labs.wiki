@@ -3,7 +3,7 @@
 
 # Welcome to Juice!
 
-**[Install Juice](Install-Juice)** to start sharing your GPU-over-IP then **[Run Juice](Run-Juice)** to see what's possible.
+**[Install Juice](Install-Juice)** to get started, then **[Run Juice](Run-Juice)** to see what's possible.
 
 **[Join our Discord Server](https://discord.gg/xWHXNX8b3V)** for ideas, questions, and feedback.
 
