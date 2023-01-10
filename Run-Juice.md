@@ -7,9 +7,106 @@ For example, assuming the directory you extracted the client archive to is inclu
 juicify <application>
 ~~~
 
+See [Juice for Compute](#juice-for-compute) for examples of running [ResNet](#resnet), [YOLO](#yolo), and [Stable Diffusion](#stable-diffusion) with Juice.
+
 See [Juice for Graphics](#juice-for-graphics) for examples of running graphical applications with Juice, e.g. [3DMark](#3dmark), [Superposition](#superposition), [Maya](#maya), and more.  Graphics workloads are currently only supported from the Windows client.  NOTE: This is a client-side restriction only -- the Juice client on Windows can connect to a Juice server running on Linux or Windows to serve graphics workloads.
 
-See [Juice for Compute](#juice-for-compute) for examples of running [ResNet](#resnet), [YOLO](#yolo), and [Stable Diffusion](#stable-diffusion) with Juice.
+
+
+# Juice for Compute
+
+These examples assume that you are running from a command prompt or shell with `juicify` available in the path, e.g. with the directory you extracted the Juice client archive to listed in the `PATH` environment variable.
+
+## PyTorch
+
+Juice can accelerate PyTorch applications with a remote GPU.  For example run the sample image classification applications for [ResNet](https://pytorch.org/hub/pytorch_vision_resnet/) and [YOLOv5](https://docs.ultralytics.com/#what-is-yolov5) with Juice by launching them through the `juicify` command line tool:
+
+## ResNet
+
+There are examples of running ResNet and YOLO with PyTorch in an Anaconda environment included with the Juice client archive.  To run these examples install [Anaconda](https://www.anaconda.com/), re-open your shell after installation, and then run the following from the directory you extracted the Juice client archive to.
+
+Create an Anaconda environment and install the latest PyTorch with CUDA 11.7 support:
+
+~~~
+conda create -n juice
+conda activate juice
+conda install pytorch torchvision torchaudio pytorch-cuda=11.7 -c pytorch -c nvidia
+~~~
+
+Run the ResNet example with Juice:
+
+~~~
+juicify python pytorch/resnet.py
+~~~
+
+When you see a result like:
+
+~~~
+Juice GPU
+Using cache found in C:\Users\charles/.cache\torch\hub\pytorch_vision_v0.9.0
+Samoyed 0.7907482981681824
+Pomeranian 0.08977659046649933
+white wolf 0.0361027754843235
+keeshond 0.02681436948478222
+Arctic fox 0.022788094356656075
+~~~
+
+... you've confirmed that Juice is working for ResNet.
+
+## YOLO
+
+Install extra dependencies required by YOLO in the same Anaconda environment before running the YOLO example:
+
+~~~
+pip install -r pytorch/requirements.txt
+~~~
+
+Run the YOLO example with Juice from the Anaconda prompt:
+
+~~~
+juicify python pytorch/yolo.py
+~~~
+
+When you see a result like:
+
+~~~
+Juice GPU
+Using cache found in C:\Users\charles/.cache\torch\hub\ultralytics_yolov5_master
+YOLOv5  2022-7-19 Python-3.10.6 torch-1.11.0 CUDA:0 (Juice GPU, 8192MiB)
+
+Fusing layers...
+YOLOv5s summary: 213 layers, 7225885 parameters, 0 gradients
+Adding AutoShape...
+image 1/1: 720x1280 2 persons, 2 ties
+Speed: 1185.4ms pre-process, 54.8ms inference, 184.0ms NMS per image at shape (1, 3, 384, 640)
+
+~~~
+
+... you've confirmed that Juice is working for YOLO.
+
+## Stable Diffusion
+
+Set up [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui):
+
+1. Install Python 3.10.6
+2. Install Git
+3. Clone `git@github.com:AUTOMATIC1111/stable-diffusion-webui.git`
+4. Download [sd-v1-4.ckpt](https://huggingface.co/CompVis/stable-diffusion-v-1-4-original/resolve/main/sd-v1-4.ckpt) to `stable-diffusion-webui/models/Stable-diffusion`
+5. Download [GFPGANv1.4.pth](https://github.com/TencentARC/GFPGAN/releases/download/v1.3.0/GFPGANv1.4.pth) to `stable-diffusion-webui`
+
+Run Stable Diffusion with Juice on Windows:
+
+~~~
+juicify webui-user.bat
+~~~
+
+Run Stable Diffusion with Juice on Linux:
+
+~~~
+juicify webui-user.sh
+~~~
+
+Browse to <http://127.0.0.1:7860> to view the user interface and generate images.
 
 # Juice for Graphics
 
@@ -110,98 +207,3 @@ Run 3DMark benchmark installed via Steam with Juice after creating `C:\Program F
 ~~~
 juicify "C:\Program Files (x86)\Steam\steamapps\common\3DMark\bin\x64\3DMark.exe"
 ~~~
-
-# Juice for Compute
-
-These examples assume that you are running from a command prompt or shell with `juicify` available in the path, e.g. with the directory you extracted the Juice client archive to listed in the `PATH` environment variable.
-
-## PyTorch
-
-Juice can accelerate PyTorch applications with a remote GPU.  For example run the sample image classification applications for [ResNet](https://pytorch.org/hub/pytorch_vision_resnet/) and [YOLOv5](https://docs.ultralytics.com/#what-is-yolov5) with Juice by launching them through the `juicify` command line tool:
-
-## ResNet
-
-There are examples of running ResNet and YOLO with PyTorch in an Anaconda environment included with the Juice client archive.  To run these examples install [Anaconda](https://www.anaconda.com/), re-open your shell after installation, and then run the following from the directory you extracted the Juice client archive to.
-
-Create an Anaconda environment and install the latest PyTorch with CUDA 11.7 support:
-
-~~~
-conda create -n juice
-conda activate juice
-conda install pytorch torchvision torchaudio pytorch-cuda=11.7 -c pytorch -c nvidia
-~~~
-
-Run the ResNet example with Juice:
-
-~~~
-juicify python pytorch/resnet.py
-~~~
-
-When you see a result like:
-
-~~~
-Juice GPU
-Using cache found in C:\Users\charles/.cache\torch\hub\pytorch_vision_v0.9.0
-Samoyed 0.7907482981681824
-Pomeranian 0.08977659046649933
-white wolf 0.0361027754843235
-keeshond 0.02681436948478222
-Arctic fox 0.022788094356656075
-~~~
-
-... you've confirmed that Juice is working for ResNet.
-
-## YOLO
-
-Install extra dependencies required by YOLO in the same Anaconda environment before running the YOLO example:
-
-~~~
-pip install -r pytorch/requirements.txt
-~~~
-
-Run the YOLO example with Juice from the Anaconda prompt:
-
-~~~
-juicify python pytorch/yolo.py
-~~~
-
-When you see a result like:
-
-~~~
-Juice GPU
-Using cache found in C:\Users\charles/.cache\torch\hub\ultralytics_yolov5_master
-YOLOv5  2022-7-19 Python-3.10.6 torch-1.11.0 CUDA:0 (Juice GPU, 8192MiB)
-
-Fusing layers...
-YOLOv5s summary: 213 layers, 7225885 parameters, 0 gradients
-Adding AutoShape...
-image 1/1: 720x1280 2 persons, 2 ties
-Speed: 1185.4ms pre-process, 54.8ms inference, 184.0ms NMS per image at shape (1, 3, 384, 640)
-
-~~~
-
-... you've confirmed that Juice is working for YOLO.
-
-## Stable Diffusion
-
-Set up [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui):
-
-1. Install Python 3.10.6
-2. Install Git
-3. Clone `git@github.com:AUTOMATIC1111/stable-diffusion-webui.git`
-4. Download [sd-v1-4.ckpt](https://huggingface.co/CompVis/stable-diffusion-v-1-4-original/resolve/main/sd-v1-4.ckpt) to `stable-diffusion-webui/models/Stable-diffusion`
-5. Download [GFPGANv1.4.pth](https://github.com/TencentARC/GFPGAN/releases/download/v1.3.0/GFPGANv1.4.pth) to `stable-diffusion-webui`
-
-Run Stable Diffusion with Juice on Windows:
-
-~~~
-juicify webui-user.bat
-~~~
-
-Run Stable Diffusion with Juice on Linux:
-
-~~~
-juicify webui-user.sh
-~~~
-
-Browse to <http://127.0.0.1:7860> to view the user interface and generate images.
