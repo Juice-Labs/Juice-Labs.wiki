@@ -108,6 +108,61 @@ juicify webui-user.sh
 
 Browse to <http://127.0.0.1:7860> to view the user interface and generate images.
 
+## MLPerf
+
+### Inference
+
+The following instructions can be used to run the MLPerf Inference benchmark using Juice. These instructions assume the use of Tensorflow and ResNet50 on a Debian based system specifically running the `classification_and_detection` benchmark.
+
+Install the following system wide packages.
+
+```
+sudo apt install -y git gcc g++ python3.10 python3.10-dev wget unzip
+```
+
+Checkout the reference MLPerf Inference benchmark (r2.1)
+
+```
+git clone -b r2.1 --recurse-submodules https://github.com/mlcommons/inference.git
+cd inference/vision/classification_and_detection
+```
+
+We'll install the dependencies in a conda environment. You'll need [Anaconda](https://www.anaconda.com/) installed. In a shell with conda activated run the following.
+
+```
+conda create -n inference
+conda activate inference
+# Tensorflow
+conda install -c conda-forge cudatoolkit=11.2 cudnn=8.1.0
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$CONDA_PREFIX/lib/
+mkdir -p $CONDA_PREFIX/etc/conda/activate.d
+echo 'export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$CONDA_PREFIX/lib/' > $CONDA_PREFIX/etc/conda/activate.d/env_vars.sh
+# MLPerf Inference setup
+pip install --upgrade pip
+pip install tensorflow pillow onnx opencv-python-headless Cython pycocotools pybind11
+pip install -e ../../loadgen/
+mkdir models
+wget https://zenodo.org/record/2535873/files/resnet50_v1.pb -O models/resnet50_v1.pb
+```
+
+We'll run with `fake_imagenet` data, run
+
+```
+./tools/make_fake_imagenet.sh
+
+export MODEL_DIR=$PWD/models
+export DATA_DIR=$PWD/fake_imagenet
+```
+
+To use imagenet override `DATA_DIR` to the location of your verification layout.
+
+Run the benchmark by running
+
+```
+juicify ./run_local.sh tf resnet50 gpu
+```
+
+
 # Juice for Graphics
 
 These examples assume that you are running from a command prompt or shell with `juicify` available in the path, e.g. with the directory you extracted the Juice client archive to listed in the `PATH` environment variable.
