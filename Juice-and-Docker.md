@@ -5,21 +5,21 @@ The Juice server and client can both be run from within a Docker container.  The
 
 The Juice server docker image is available on [DockerHub](https://hub.docker.com/r/juicelabs/server/tags) at [juicelabs/server](https://hub.docker.com/r/juicelabs/server).
 
-Images are tagged with `<release>-<os>` replacing `<release>`with a release timestamp and Git hash from [Juice-Labs/releases](https://github.com/Juice-Labs/Juice-Labs/releases) and `<os>` with `ubuntu-18`, `ubuntu-20`, or `ubuntu-22` as necessary.  Once you have a Docker host setup and able to run `nvidia-smi` successfully then you should be able to run a Juice server.
+Images are tagged with `<release>` replacing `<release>`with a release timestamp and Git hash from [Juice-Labs/releases](https://github.com/Juice-Labs/Juice-Labs/releases).  Once you have a Docker host setup and able to run `nvidia-smi` successfully then you should be able to run a Juice server.
 
 Pull the Juice server release `2022-12-13-2258-fb13d0cc` for Ubuntu 18:
 
 ~~~
-docker pull juicelabs/server:2022-12-13-2258-fb13d0cc-ubuntu-18
+docker pull juicelabs/server:2022-12-13-2258-fb13d0cc
 ~~~
 
 Run the Juice server release `2022-12-13-2258-fb13d0cc`:
 
 ~~~
-docker run -it --rm --gpus all -v 43210:43210 juicelabs/server:2022-12-13-2258-fb13d0cc-ubuntu-18
+docker run -it --rm --gpus all -v 43210:43210 juicelabs/server:2022-12-13-2258-fb13d0cc
 ~~~
 
-The [juicelabs/server](https://hub.docker.com/r/juicelabs/server) Docker image is built from [server/ubuntu/Dockerfile](../blob/master/server/ubuntu/Dockerfile) in this repositiory.  Use this as an example for building your own Docker images containing the Juice server.
+The [juicelabs/server](https://hub.docker.com/r/juicelabs/server) Docker image is built from [server/Dockerfile](../blob/master/.docker/server/Dockerfile) in this repositiory.  Use this as an example for building your own Docker images containing the Juice server.
 
 ### Setting TCP Port
 
@@ -41,9 +41,9 @@ RUN \
     apt-get install -y libvulkan1 libgl1 libglib2.0-0 wget
 
 RUN \
-    wget https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceClient-ubuntu-18.tar.gz && \
+    wget https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceClient-linux.tar.gz && \
     mkdir JuiceClient && \
-    tar -xf ../JuiceClient-ubuntu-18.tar.gz -C JuiceClient
+    tar -xf ../JuiceClient-linux.tar.gz -C JuiceClient
 
 RUN \
     apt-get install -y python3 python3-pip && \
@@ -52,7 +52,7 @@ RUN \
 WORKDIR /JuiceClient
 ~~~
 
-An example Juice client Docker image can be built built from [client/Dockerfile](../blob/master/client/Dockerfile).
+An example Juice client Docker image can be built built from [client/Dockerfile](../blob/master/.docker/client/Dockerfile).
 
 Build the Juice client Docker image:
 
