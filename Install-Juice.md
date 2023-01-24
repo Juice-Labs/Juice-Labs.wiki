@@ -61,7 +61,7 @@ sudo ufw allow 43210
 **Download and install the latest Juice server for Linux:**
 
 1. Download the [latest Juice server for Linux](https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceServer-linux.tar.gz)
-2. Extract `JuiceServer-ubuntu-18.tar.gz` to a directory, e.g. `JuiceServer`
+2. Extract `JuiceServer-linux.tar.gz` to a directory, e.g. `JuiceServer`
 3. Run `setup.sh` in that directory
 
 For example:
@@ -122,7 +122,7 @@ sudo apt install libvulkan1 libgl1 libglib2.0-0
 **Download and extract the latest Juice client:**
 
 1. Download the [latest Juice client for Linux](https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceClient-linux.tar.gz)
-2. Extract `JuiceClient-ubuntu-18.tar.gz` to a directory, e.g. `JuiceClient`
+2. Extract `JuiceClient-linux.tar.gz` to a directory, e.g. `JuiceClient`
 
 For example:
 
