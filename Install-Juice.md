@@ -60,21 +60,19 @@ sudo ufw allow 43210
 
 **Download and install the latest Juice server for Linux:**
 
-1. Download the [latest Juice server for Linux](https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceServer-ubuntu-18.tar.gz)
+1. Download the [latest Juice server for Linux](https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceServer-linux.tar.gz)
 2. Extract `JuiceServer-ubuntu-18.tar.gz` to a directory, e.g. `JuiceServer`
 3. Run `setup.sh` in that directory
 
 For example:
 
 ~~~
-wget https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceServer-ubuntu-18.tar.gz
+wget https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceServer-linux.tar.gz
 mkdir JuiceServer
 cd JuiceServer
-tar -xf ../JuiceServer-ubuntu-18.tar.gz
+tar -xf ../JuiceServer-linux.tar.gz
 ./setup.sh
 ~~~
-
-NOTE: This example uses the Ubuntu 18 build that works across Ubuntu 18, 20, and 22.  There are also builds available specifically for Ubuntu 20 and 22.  We're happy to support other Linux distributions if there is demand -- contact us on the [Juice Labs Discord](https://discord.gg/xWHXNX8b3V) or at [info@juicelabs.co](mailto:info@juicelabs.co).
 
 **Run the server:**
 
@@ -123,18 +121,16 @@ sudo apt install libvulkan1 libgl1 libglib2.0-0
 
 **Download and extract the latest Juice client:**
 
-1. Download the [latest Juice client for Linux](https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceClient-ubuntu-18.tar.gz)
+1. Download the [latest Juice client for Linux](https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceClient-linux.tar.gz)
 2. Extract `JuiceClient-ubuntu-18.tar.gz` to a directory, e.g. `JuiceClient`
 
 For example:
 
 ~~~
-wget https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceClient-ubuntu-18.tar.gz
+wget https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceClient-linux.tar.gz
 mkdir JuiceClient
-tar -xf ../JuiceClient-ubuntu-18.tar.gz -C JuiceClient
+tar -xf ../JuiceClient-linux.tar.gz -C JuiceClient
 ~~~
-
-NOTE: This example uses the Ubuntu 18 build that works across Ubuntu 18, 20, and 22.  There are also builds available specifically for Ubuntu 20 and 22.  We're happy to support other Linux distributions if there is demand -- contact us on the [Juice Labs Discord](https://discord.gg/xWHXNX8b3V) or at [info@juicelabs.co](mailto:info@juicelabs.co).
 
 **Configure the server to connect to:**
 
