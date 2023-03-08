@@ -45,6 +45,9 @@ NOTE:  Juice caches data on the server to reduce network traffic when loading.  
 For example on an Ubuntu-based system:
 
 ~~~
+sudo apt update
+sudo apt install libvulkan1 libgl1 libglib2.0-0
+
 # Install NVIDIA driver 515
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt install nvidia-driver-515
