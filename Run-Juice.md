@@ -90,7 +90,7 @@ Set up [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/s
 
 1. Install Python 3.10.6
 2. Install Git
-3. Clone `git@github.com:AUTOMATIC1111/stable-diffusion-webui.git`
+3. Clone `https://github.com/AUTOMATIC1111/stable-diffusion-webui.git`
 4. Download [sd-v1-4.ckpt](https://huggingface.co/CompVis/stable-diffusion-v-1-4-original/resolve/main/sd-v1-4.ckpt) to `stable-diffusion-webui/models/Stable-diffusion`
 5. Download [GFPGANv1.4.pth](https://github.com/TencentARC/GFPGAN/releases/download/v1.3.0/GFPGANv1.4.pth) to `stable-diffusion-webui`
 
