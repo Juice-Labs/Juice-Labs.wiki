@@ -11,7 +11,7 @@ with torch.cuda.device(<device>):
 
 # NCCL
 
-NCCL is supported, including in PyTorch and Tensorflow. Simply select the NCCL backend when running the specific CUDA workload. All available transports except multi-node connections are currently supported.
+NCCL is supported currently on Linux, including in PyTorch and Tensorflow. Simply select the NCCL backend when running the specific CUDA workload. All available transports except multi-node connections are currently supported.
 
 # Filtering
 
