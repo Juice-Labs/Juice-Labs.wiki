@@ -132,7 +132,8 @@ For example:
 ~~~
 wget https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceClient-linux.tar.gz
 mkdir JuiceClient
-tar -xf ../JuiceClient-linux.tar.gz -C JuiceClient
+cd JuiceClient
+tar -xf ../JuiceClient-linux.tar.gz
 ~~~
 
 **Configure the server to connect to:**
