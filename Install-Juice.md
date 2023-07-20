@@ -38,9 +38,9 @@ NOTE:  Juice caches data on the server to reduce network traffic when loading.  
 
 **Install prerequisites:**
 
-1. Install NVIDIA driver 515.48 or later and reboot
-2. Install CUDA toolkit 11.7
-3. Allow access to TCP port 43210 (optional)
+1. Install NVIDIA driver 530.30 or later and reboot
+2. Install CUDA toolkit 11.8
+3. Allow access to TCP port 43210
 
 For example on an Ubuntu-based system:
 
