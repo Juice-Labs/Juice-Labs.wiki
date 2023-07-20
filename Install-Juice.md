@@ -17,22 +17,19 @@ Install the Juice client software on any machine with applications that require 
 
 1. Download the [latest Juice server for Windows](https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceServer-windows.zip)
 2. Extract `JuiceServer-windows.zip` to a directory, e.g. `JuiceServer`
-3. Run `setup.bat`
 
 **Run the server:**
 
-Run the Juice server by executing `run.bat` from the `JuiceServer` directory created in the setup step above.  Leave the resulting window open.  You should see the following output once the server is running:
+Run the Juice server by executing `agent.exe` from the `JuiceServer` directory created in the setup step above.  Leave the resulting window open.  You should see the following output once the server is running:
 
 ~~~
-Juice Agent, version undefined
-Copyright 2021-2022 Juice Technologies, Inc.
-Hostname: DESKTOP-JV14IDF
-Controller: undefined
-listening on :::43210
-info: GPU UDP update broadcast disabled.
+2023/07/19 23:24:44 Info: Juice Agent, v0.0.0
+2023/07/19 23:24:44 Warning: TLS is disabled, data will be unencrypted
+2023/07/19 23:24:45 Info: GPUs
+2023/07/19 23:24:45 Info:   0 @ 00000000:01:00.0: NVIDIA GeForce RTX 2070 SUPER 8192MB
 ~~~
 
-NOTE:  Juice caches data on the server to reduce network traffic when loading.  The disk space needed varies based on use case, but starting with 50GB or more is a good idea.  [The cache can be cleared manually](https://github.com/Juice-Labs/Juice-Labs/wiki/FAQ#im-running-out-of-disk-space---how-can-i-clear-part-of-the-juice-server-cache) without interrupting Juice operation.
+NOTE: Juice caches data on the server to reduce network traffic when loading.  The disk space needed varies based on use case, but starting with 50GB or more is a good idea.  [The cache can be cleared manually](https://github.com/Juice-Labs/Juice-Labs/wiki/FAQ#im-running-out-of-disk-space---how-can-i-clear-part-of-the-juice-server-cache) without interrupting Juice operation.
 
 # Juice Server (Linux)
 
@@ -65,7 +62,6 @@ sudo ufw allow 43210
 
 1. Download the [latest Juice server for Linux](https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceServer-linux.tar.gz)
 2. Extract `JuiceServer-linux.tar.gz` to a directory, e.g. `JuiceServer`
-3. Run `setup.sh` in that directory
 
 For example:
 
@@ -74,23 +70,20 @@ wget https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceServ
 mkdir JuiceServer
 cd JuiceServer
 tar -xf ../JuiceServer-linux.tar.gz
-./setup.sh
 ~~~
 
 **Run the server:**
 
-Run the Juice server by executing `run.sh` from the directory you have installed to.  Leave the resulting window open.  You should see the following output once the server is running:
+Run the Juice server by executing `agent` from the directory you have installed to.  Leave the resulting window open.  You should see the following output once the server is running:
 
 ~~~
-Juice Agent, version undefined
-Copyright 2021-2022 Juice Technologies, Inc.
-Hostname: DESKTOP-JV14IDF
-Controller: undefined
-listening on :::43210
-info: GPU UDP update broadcast disabled.
+2023/07/20 00:45:02 Info: Juice Agent, v0.0.0
+2023/07/20 00:45:02 Warning: TLS is disabled, data will be unencrypted
+2023/07/19 00:45:03 Info: GPUs
+2023/07/19 00:45:03 Info:   0 @ 00000000:01:00.0: NVIDIA GeForce RTX 2070 SUPER 8192MB
 ~~~
 
-NOTE:  Juice caches data on the server to reduce network traffic when loading.  The disk space needed varies based on use case, but starting with 50GB or more is a good idea.  [The cache can be cleared manually](https://github.com/Juice-Labs/Juice-Labs/wiki/FAQ#im-running-out-of-disk-space---how-can-i-clear-part-of-the-juice-server-cache) without interrupting Juice operation.
+NOTE: Juice caches data on the server to reduce network traffic when loading.  The disk space needed varies based on use case, but starting with 50GB or more is a good idea.  [The cache can be cleared manually](https://github.com/Juice-Labs/Juice-Labs/wiki/FAQ#im-running-out-of-disk-space---how-can-i-clear-part-of-the-juice-server-cache) without interrupting Juice operation.
 
 # Juice Client (Windows)
 
