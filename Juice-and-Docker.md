@@ -66,8 +66,8 @@ Run the Juice client Docker image:
 docker run --rm -it juicelabs/client
 ~~~
 
-From within the Docker container run the PyTorch ResNet example setting the `JUICE_CFG_OVERRIDE` environment variable to the host, running the Juice server, to connect to:
+Run the PyTorch ResNet example inside the Docker container, using `--host` to set the Juice server to connect to:
 
 ~~~sh
-JUICE_CFG_OVERRIDE='{"host": "192.168.1.2"}' /bin/sh ./juicify python3 pytorch/resnet.py
+/bin/sh ./juicify --host 192.168.1.2 python3 pytorch/resnet.py
 ~~~
