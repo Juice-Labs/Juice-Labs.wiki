@@ -97,13 +97,13 @@ Set up [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/s
 Run Stable Diffusion with Juice on Windows:
 
 ~~~
-juicify webui-user.bat
+juicify webui.bat
 ~~~
 
 Run Stable Diffusion with Juice on Linux:
 
 ~~~
-juicify webui-user.sh
+juicify webui.sh
 ~~~
 
 Browse to <http://127.0.0.1:7860> to view the user interface and generate images.
