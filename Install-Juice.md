@@ -9,7 +9,7 @@ Install the Juice client software on any machine with applications that require 
 
 **Install prerequisites:**
 
-1. Install NVIDIA driver 516.59 or later
+1. Install NVIDIA driver 528.49 or later
 2. Install the [Microsoft Visual C++ runtime](https://aka.ms/vs/17/release/vc_redist.x64.exe)
 3. Allow access to TCP port 43210
 
