@@ -98,7 +98,7 @@ NOTE: Juice caches data on the server to reduce network traffic when loading.  T
 
 **Configure the server to connect to:**
 
-Edit `juice.cfg` and set `host` to the IP address or hostname of the Juice server to connect to.
+Edit `juice.cfg` and set `servers` to the IP address or hostname of the Juice server to connect to.
 
 See [Juice for Graphics](Run-Juice#juice-for-graphics) and [Juice for Compute](Run-Juice#juice-for-compute) for examples of running applications with Juice on Windows.
 
@@ -131,6 +131,6 @@ tar -xf ../JuiceClient-linux.tar.gz
 
 **Configure the server to connect to:**
 
-Edit `juice.cfg` and set `host` to the IP address or hostname of the Juice server to connect to.
+Edit `juice.cfg` and set `servers` to the IP address or hostname of the Juice server to connect to.
 
 See [Juice for Compute](Run-Juice#juice-for-compute) for examples of running ResNet, YOLO, and Stable Diffusion on Linux with Juice.  The Juice client for Linux doesn't currently support graphics workloads.
