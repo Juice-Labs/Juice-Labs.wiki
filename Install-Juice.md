@@ -58,6 +58,8 @@ sudo reboot
 sudo ufw allow 43210
 ~~~
 
+NOTE: Installing NVIDIA drivers on AWS EC2 instances is more involved than installing with `apt`.  Follow the instructions at [Install NVIDIA drivers on Linux instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-nvidia-driver.html) to install a GRID or NVIDIA gaming driver.
+
 **Download and install the latest Juice server for Linux:**
 
 1. Download the [latest Juice server for Linux](https://github.com/Juice-Labs/Juice-Labs/releases/latest/download/JuiceServer-linux.tar.gz)
