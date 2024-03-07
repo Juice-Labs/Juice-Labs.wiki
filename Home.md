@@ -3,11 +3,9 @@
 
 # Welcome to Juice!
 
-**[Install Juice](Install-Juice)** to get started, then **[Run Juice](Run-Juice)** to see what's possible.
+## _We've been hard at work building the core Juice technology into an easy-to-use product, accessible through both a desktop app and via CLI.  We have stopped updating or supporting this Community Version._
 
-**[Join our Discord Server](https://discord.gg/xWHXNX8b3V)** for ideas, questions, and feedback.
-
-We're offering our Community Version here for your use, governed by these [Terms and Conditions](Terms-and-Conditions).
+_Please contact us via our website or at info@juicelabs.co to inquire about early access to our upcoming product._ 
 
 # What is Juice?
 
