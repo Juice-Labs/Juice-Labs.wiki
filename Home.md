@@ -3,20 +3,15 @@
 
 # Welcome to Juice!
 
-## _We've been hard at work building the core Juice technology into an easy-to-use product, accessible through both a desktop app and via CLI.  We have stopped updating or supporting this Community Version._
+See [our home page](https://www.juicelabs.co/) and [our docs site](https://juice-labs.github.io/juice-docs/docs/juice/intro) for the latest info.
 
-_Please contact us via our website or at info@juicelabs.co to inquire about early access to our upcoming product._ 
+## There is now a [free version](https://app.juicelabs.co/login?mode=signup) of the Juice product available.
 
 # What is Juice?
 
 Juice is **GPU-over-IP**: client/server software that allows GPUs to be used over a standard TCP/IP network.  Run the Juice server on a machine with a physical GPU, and then immediately access that GPU from any machine with the Juice client software.
 
 Client applications are unaware that the physical GPU is remote and **no modifications are necessary to application software**.  Juice client and server software runs equally well on **physical machines**, **VMs**, and **containers** on both **Linux** and **Windows**.  The only hard requirements are a GPU to serve and a network connection between the client and server.
-
-Once Juice is installed, launching an application to use remote GPU is as simple as running it through our command line tool `juicify`.  For example:
-
-- Run [3DMark](https://www.3dmark.com/) with `juicify "C:\Program Files\UL\3DMark\3DMark.exe"`
-- Run [PyTorch](https://pytorch.org/)-based inference with `juicify python pytorch/resnet.py`
 
 # Why Juice?
 
